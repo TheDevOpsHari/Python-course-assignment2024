@@ -1,0 +1,8 @@
+a=(float)(input("enter the value for a"))
+x=(int)(input("enter the value for x"))
+print(type(a))
+print(type(x))
+z=(a/x)
+print("value of a is",a)
+print("value of x is",x)
+print(z)
